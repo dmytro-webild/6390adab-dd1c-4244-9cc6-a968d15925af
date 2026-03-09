@@ -19,7 +19,7 @@ export default function LandingPage() {
       borderRadius="pill"
       contentWidth="smallMedium"
       sizing="mediumLargeSizeMediumTitles"
-      background="aurora"
+      background="circleGradient"
       cardStyle="layered-gradient"
       primaryButtonStyle="primary-glow"
       secondaryButtonStyle="solid"
@@ -45,7 +45,7 @@ export default function LandingPage() {
           description="Experience premium dentistry in a serene environment. Our expert team combines advanced technology with compassionate care to create your perfect smile."
           tag="Award-Winning Practice"
           tagIcon={Award}
-          background={{ variant: "aurora" }}
+          background={{ variant: "glowing-orb" }}
           kpis={[
             { value: "25+", label: "Years Excellence" },
             { value: "10,000+", label: "Happy Patients" },
@@ -159,7 +159,7 @@ export default function LandingPage() {
           title="Schedule Your Consultation"
           description="Get updates on new treatments, special offers, and dental health tips. Plus, receive a complimentary consultation."
           tagIcon={Bell}
-          background={{ variant: "aurora" }}
+          background={{ variant: "sparkles-gradient" }}
           useInvertedBackground={false}
           imageSrc="http://img.b2bpic.net/free-photo/side-view-chairs-airport_23-2148255982.jpg"
           mediaAnimation="blur-reveal"
