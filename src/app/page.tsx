@@ -72,17 +72,23 @@ export default function LandingPage() {
           textboxLayout="default"
           features={[
             {
-              title: "Cosmetic Dentistry",              description: "Achieve your dream smile with advanced whitening, veneers, and smile design treatments.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-dentist-patient_23-2149164297.jpg"},
+              title: "Cosmetic Dentistry",              description: "Achieve your dream smile with advanced whitening, veneers, and smile design treatments.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-dentist-patient_23-2149164297.jpg",              button: { text: "Learn More", href: "#services" }
+            },
             {
-              title: "Implants & Restorations",              description: "Natural-looking replacements for missing teeth using state-of-the-art implant technology.",              imageSrc: "http://img.b2bpic.net/free-photo/dentist-with-face-shield-reviewing-panoramic-mouth-x-ray-image-patient-global-pandemic-assistant-doctor-talking-with-senior-woman-wearing-suit-coverall-protection-suit-mask-gloves_482257-3235.jpg"},
+              title: "Implants & Restorations",              description: "Natural-looking replacements for missing teeth using state-of-the-art implant technology.",              imageSrc: "http://img.b2bpic.net/free-photo/dentist-with-face-shield-reviewing-panoramic-mouth-x-ray-image-patient-global-pandemic-assistant-doctor-talking-with-senior-woman-wearing-suit-coverall-protection-suit-mask-gloves_482257-3235.jpg",              button: { text: "Learn More", href: "#services" }
+            },
             {
-              title: "Preventive Care",              description: "Regular cleanings, screenings, and education to maintain your optimal oral health.",              imageSrc: "http://img.b2bpic.net/free-photo/dentist-showing-patient-how-brush-teeth_107420-74175.jpg"},
+              title: "Preventive Care",              description: "Regular cleanings, screenings, and education to maintain your optimal oral health.",              imageSrc: "http://img.b2bpic.net/free-photo/dentist-showing-patient-how-brush-teeth_107420-74175.jpg",              button: { text: "Learn More", href: "#services" }
+            },
             {
-              title: "Orthodontics",              description: "Discreet and effective solutions including clear aligners and traditional braces.",              imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-hispanic-woman-with-braids-smiling_181624-60268.jpg"},
+              title: "Orthodontics",              description: "Discreet and effective solutions including clear aligners and traditional braces.",              imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-hispanic-woman-with-braids-smiling_181624-60268.jpg",              button: { text: "Learn More", href: "#services" }
+            },
             {
-              title: "Emergency Dentistry",              description: "Prompt and professional care for dental emergencies and urgent situations.",              imageSrc: "http://img.b2bpic.net/free-photo/female-doctor-blue-uniform-making-pillow-gesture_176474-19602.jpg"},
+              title: "Emergency Dentistry",              description: "Prompt and professional care for dental emergencies and urgent situations.",              imageSrc: "http://img.b2bpic.net/free-photo/female-doctor-blue-uniform-making-pillow-gesture_176474-19602.jpg",              button: { text: "Learn More", href: "#services" }
+            },
             {
-              title: "Pediatric Dentistry",              description: "Gentle, specialized care designed to keep children's teeth healthy and beautiful.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-girl-writing-board_1098-1127.jpg"},
+              title: "Pediatric Dentistry",              description: "Gentle, specialized care designed to keep children's teeth healthy and beautiful.",              imageSrc: "http://img.b2bpic.net/free-photo/close-up-girl-writing-board_1098-1127.jpg",              button: { text: "Learn More", href: "#services" }
+            },
           ]}
           gridVariant="bento-grid"
           animationType="slide-up"
