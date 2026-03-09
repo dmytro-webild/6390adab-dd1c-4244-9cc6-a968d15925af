@@ -1,52 +1,22 @@
-import type { Metadata } from "next";
-import { Halant } from "next/font/google";
-import { Inter } from "next/font/google";
-import "./globals.css";
-import { ServiceWrapper } from "@/components/ServiceWrapper";
-import Tag from "@/tag/Tag";
+import type { Metadata } from 'next';
+import { Inter } from 'next/font/google';
+import './globals.css';
 
-const halant = Halant({
-  variable: "--font-halant",  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-});
-
-const inter = Inter({
-  variable: "--font-inter",  subsets: ["latin"],
-});
+const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: "Luxury Dental Practice | Expert Cosmetic & General Dentistry",  description: "Experience premium dental care with award-winning cosmetic dentistry, implants, and comprehensive treatments. Book your consultation today.",  keywords: "luxury dental practice, cosmetic dentistry, dental implants, professional teeth whitening, orthodontics",  metadataBase: new URL("https://radiantsmiledental.com"),
-  alternates: {
-    canonical: "https://radiantsmiledental.com"},
-  openGraph: {
-    title: "Radiant Smile Dental | Premium Dental Excellence",    description: "Transform your smile with our luxury dental practice offering cosmetic dentistry, implants, and expert care.",    url: "https://radiantsmiledental.com",    siteName: "Radiant Smile Dental",    images: [
-      {
-        url: "http://img.b2bpic.net/free-photo/equipment-dental-instruments-dentist-s-office-tools-close-up_8353-1676.jpg",        alt: "Radiant Smile Dental Practice"},
-    ],
-    type: "website"},
-  twitter: {
-    card: "summary_large_image",    title: "Luxury Dental Practice | Radiant Smile",    description: "Premium cosmetic dentistry and expert dental care for your perfect smile.",    images: ["http://img.b2bpic.net/free-photo/equipment-dental-instruments-dentist-s-office-tools-close-up_8353-1676.jpg"],
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  title: 'Radiant Smile Dental',
+  description: 'Exceptional dental care meets modern comfort',
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <ServiceWrapper>
-        <body
-          className={`${halant.variable} ${inter.variable} antialiased`}
-        >
-          <Tag />
-          {children}
-        
+    <html lang="en">
+      <body className={inter.className}>{children}
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -1414,7 +1384,6 @@ export default function RootLayout({
           }}
         />
       </body>
-      </ServiceWrapper>
     </html>
   );
 }
